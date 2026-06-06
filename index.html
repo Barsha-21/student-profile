@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="form-section">
+        <h2>Student Profile Form</h2>
+
+        <input type="text" id="name" placeholder="Enter Name">
+        <input type="number" id="age" placeholder="Enter Age">
+        <input type="text" id="course" placeholder="Enter Course">
+        <input type="text" id="college" placeholder="Enter College">
+        <input type="email" id="email" placeholder="Enter Email">
+
+        <button onclick="generateProfile()">Generate Profile</button>
+    </div>
+
+    <div class="profile-section">
+        <h2>Student Profile</h2>
+
+        <div class="profile-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Student">
+            
+            <h3 id="pname">Student Name</h3>
+            <p><strong>Age:</strong> <span id="page">--</span></p>
+            <p><strong>Course:</strong> <span id="pcourse">--</span></p>
+            <p><strong>College:</strong> <span id="pcollege">--</span></p>
+            <p><strong>Email:</strong> <span id="pemail">--</span></p>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
